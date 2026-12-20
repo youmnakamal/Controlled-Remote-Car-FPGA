@@ -1,0 +1,22 @@
+# Quartus generated files
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+*.qws
+*.bak
+*.rpt
+*.summary
+*.smsg
+*.done
+
+# ModelSim generated files
+work/
+transcript
+vsim.wlf
+modelsim.ini
+
+# OS junk
+.DS_Store
+Thumbs.db
